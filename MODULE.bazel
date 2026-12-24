@@ -1,0 +1,8 @@
+# External Bazel module consuming the local Rattle checkout at ../rattle.
+# See ../rattle/tests/outside/MODULE.bazel for the upstream template.
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "../rattle",
+)

@@ -1,0 +1,19 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "bpath_bench",
+    crate_edition = "2021",
+    fallback = False,
+    o3 = True,
+    processor = select({
+        "//:tier_v4": "x86-64-v4+vbmi2+vnni+vpopcntdq",
+        "//:tier_v3": "x86-64-v3",
+        "//conditions:default": "",
+    }),
+    proved = False,
+    whole_program = True,
+    deps = [
+        "//bpath:bpath",
+        "@rattle//library/std",
+    ],
+)

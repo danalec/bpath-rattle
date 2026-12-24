@@ -1,0 +1,31 @@
+# Root convenience aliases for bpath-rattle.
+# Build the O3 benchmark binary on a Linux x86-64 machine with >= 32 GiB RAM
+# (after bootstrapping ../rattle/build/rattle):
+#
+#   bazel build //:bpath_bench
+#
+# Optional --define=tier=v3 or --define=tier=v4 selects the `processor`
+# attribute (note: unproved builds ignore `processor`, while proved verdicts
+# enforce it for `asm fn` code).
+
+config_setting(
+    name = "tier_v3",
+    define_values = {"tier": "v3"},
+)
+
+config_setting(
+    name = "tier_v4",
+    define_values = {"tier": "v4"},
+)
+
+alias(
+    name = "bpath",
+    actual = "//bpath:bpath",
+    visibility = ["//visibility:public"],
+)
+
+alias(
+    name = "bpath_bench",
+    actual = "//bench:bpath_bench",
+    visibility = ["//visibility:public"],
+)

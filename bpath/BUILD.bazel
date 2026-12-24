@@ -1,0 +1,8 @@
+load("@rattle//bazel:rules.bzl", "rattle_library")
+
+rattle_library(
+    name = "bpath",
+    crate_edition = "2021",
+    proved = False,
+    deps = ["@rattle//library/std"],
+)
