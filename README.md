@@ -1,5 +1,7 @@
 # `bpath-rattle`
 
+[![License: AGPL-3.0 or Commercial](https://img.shields.io/badge/License-AGPL--3.0%20or%20Commercial-blue.svg)](LICENSE-COMMERCIAL.md)
+
 Experimental **Rattle** port (`.rs` Rust dialect, `crate_edition = "2021"`) of the core shortest-path engine from [`danalec/bpath-rs`](https://github.com/danalec/bpath-rs) (`bpath` v0.2.1), which is itself the Rust port of the upstream C99 engine and Lean 4 formal verification project [`danalec/bpath`](https://github.com/danalec/bpath/).
 
 > [!WARNING]
@@ -120,4 +122,4 @@ Prerequisites: x86-64 Linux with AVX2, `>= 32 GiB` RAM, `bazelisk` installed as 
 
 ## License
 
-Dual-licensed under **GNU AGPL-3.0-only** ([`LICENSE`](LICENSE)) for open-source use, or a **commercial license** for closed-source / proprietary / SaaS deployments (contact `danalec@gmail.com`).
+Dual-licensed under **GNU AGPL-3.0-only** ([`LICENSE`](LICENSE)) for open-source use, or a **commercial license** ([`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)) for closed-source / proprietary / SaaS deployments (contact `danalec@gmail.com`).
